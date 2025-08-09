@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000;
+    color: #0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3em;
+    text-shadow: 0 0 10px #0f0;
+}
+
+p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.mirror-box {
+    position: relative;
+    width: 640px;
+    height: 480px;
+    border: 2px solid #0f0;
+    box-shadow: 0 0 20px #0f0;
+    background: #0a0a0a;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1); /* Flips the video to act like a real mirror */
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: scaleX(-1); /* Flips the face detection box as well */
+}
+
+#roast-display {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 5px;
+    max-width: 80%;
+    word-wrap: break-word;
+    box-shadow: 0 0 10px #f00;
+}
